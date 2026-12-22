@@ -59,7 +59,10 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--brick); outline
 .hero p { margin: 0 0 22px; font-size: 19px; max-width: 34ch; color: rgba(255,255,255,.92); }
 .hero .mic { width: 120px; filter: drop-shadow(0 8px 18px rgba(0,0,0,.25)); }
 .badges { display: flex; gap: 10px; flex-wrap: wrap; }
-.badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.3); color: #fff; padding: 10px 16px; border-radius: 14px; font-weight: 700; font-size: 15px; }
+.badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.3); color: #fff; padding: 10px 16px; border-radius: 14px; font-weight: 700; font-size: 15px; text-decoration: none; }
+a.badge { background: #fff; color: var(--brick); border-color: #fff; }
+a.badge:hover { background: var(--cream); }
+.badge.muted { opacity: .8; font-weight: 600; }
 
 /* Cards */
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 28px; }
